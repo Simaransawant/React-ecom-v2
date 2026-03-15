@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "slug": "urban-runner-sneakers",
+    "name": "Urban Runner Sneakers",
+    "description": "Breathable mesh sneakers with responsive cushioning.",
+    "price": 99.99,
+    "rating": 4.7,
+    "category": "Shoes",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+  },
+  {
+    "id": "p2",
+    "slug": "minimal-leather-backpack",
+    "name": "Minimal Leather Backpack",
+    "description": "Premium leather backpack for everyday carry.",
+    "price": 149.99,
+    "rating": 4.5,
+    "category": "Bags",
+    "image": "https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=800"
+  },
+  {
+    "id": "p3",
+    "slug": "smart-fitness-watch",
+    "name": "Smart Fitness Watch",
+    "description": "Track workouts, health metrics, and notifications.",
+    "price": 199.99,
+    "rating": 4.8,
+    "category": "Wearables",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+  },
+  {
+    "id": "p4",
+    "slug": "wireless-noise-headphones",
+    "name": "Wireless Noise Headphones",
+    "description": "Immersive sound with adaptive noise canceling.",
+    "price": 249.99,
+    "rating": 4.6,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+  },
+  {
+    "id": "p5",
+    "slug": "oversized-hoodie",
+    "name": "Oversized Hoodie",
+    "description": "Soft cotton blend hoodie with modern fit.",
+    "price": 69.99,
+    "rating": 4.4,
+    "category": "Apparel",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800"
+  },
+  {
+    "id": "p6",
+    "slug": "ergonomic-office-chair",
+    "name": "Ergonomic Office Chair",
+    "description": "Lumbar support chair for productive workdays.",
+    "price": 329.99,
+    "rating": 4.9,
+    "category": "Furniture",
+    "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?w=800"
+  }
+]
