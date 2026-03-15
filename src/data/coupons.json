@@ -1,0 +1,16 @@
+[
+  {
+    "code": "SAVE10",
+    "discountType": "percentage",
+    "discountValue": 10,
+    "expiryDate": "2028-12-31",
+    "usageLimit": 100
+  },
+  {
+    "code": "WELCOME20",
+    "discountType": "fixed",
+    "discountValue": 20,
+    "expiryDate": "2027-06-30",
+    "usageLimit": 50
+  }
+]

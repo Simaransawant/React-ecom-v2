@@ -1,0 +1,20 @@
+[
+  {
+    "id": "b1",
+    "slug": "how-to-build-capsule-wardrobe",
+    "title": "How to Build a Capsule Wardrobe",
+    "excerpt": "Create a timeless wardrobe with fewer, better pieces.",
+    "content": "A capsule wardrobe focuses on quality essentials. Start with neutral basics, then layer with seasonal accents.",
+    "cover": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000",
+    "author": "Ecom Team"
+  },
+  {
+    "id": "b2",
+    "slug": "best-gadgets-for-remote-work",
+    "title": "Best Gadgets for Remote Work",
+    "excerpt": "Upgrade your home office with these productivity essentials.",
+    "content": "From ergonomic seating to focused audio, the right devices improve comfort and output.",
+    "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000",
+    "author": "Tech Editor"
+  }
+]
